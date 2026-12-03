@@ -13,8 +13,6 @@
   - Tự động quét model, cấu hình tham số chi tiết (`contextWindow`, `maxOutputTokens`, `temperature`, `topP`, `topK`, `thinkingMode`, `reasoningEffort`, `thinkingBudget`).
 - **ChatGPT OAuth Pool & Hạn mức**:
   - Đăng nhập nhiều tài khoản qua **Sign in with ChatGPT (SIWC)** / **Codex OAuth (PKCE)**, hỗ trợ chiến lược xoay vòng `fill-first` và `round-robin`, giới hạn sticky và khóa model theo tài khoản.
-- **Tích hợp Antigravity 1-Click**:
-  - Cài đặt plugin & MCP server (`nexa-studio-telemetry`), đồng bộ cài đặt gateway và khởi chạy / reset **Antigravity** trực tiếp từ Trang chủ.
 - **Thử nghiệm & Giám sát thời gian thực**:
   - **Playground** streaming trực tiếp qua Tauri Channel, **Activity Log** theo dõi độ trễ / TTFT / cache hit, và **Usage Telemetry** thống kê lưu lượng theo provider, model và tài khoản OAuth.
 - **Bảo mật & Đóng gói Portable 1 file `.exe`**:
