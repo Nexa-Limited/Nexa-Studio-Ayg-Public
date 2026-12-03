@@ -4,6 +4,16 @@
 
 ---
 
+## Nhà phát triển
+
+- **Đội ngũ phát triển**: **Nexa Team** ([Nexa Software](https://nexa.io.vn))
+- **Trang chủ**: https://nexa.io.vn
+- **Tài liệu & Wiki**: https://wiki.nexa.io.vn
+- **Trung tâm hỗ trợ**: https://nexa.io.vn/support
+- **Mã nguồn & Ad Feed công khai**: https://github.com/Nexa-Limited/Nexa-Studio-Ayg-Public
+- **Cộng đồng**: [Facebook](https://facebook.com/nexa.software) · [Telegram](https://t.me/nexa_discussion)
+
+
 ## Tính năng chính
 
 - **Loopback AI Gateway**:
@@ -19,4 +29,14 @@
   - Kiểm soát IPC qua `require_local_main` và `main-capability`, CSP khóa chặt (`script-src 'self'`), `unwrap_used`/`expect_used = "deny"`, strip symbols, fat LTO, Control Flow Guard và remapping đường dẫn biên dịch.
 
 ---
+
+## Nhà phát triển
+
+- **Đội ngũ phát triển**: **Nexa Team** ([Nexa Software](https://nexa.io.vn))
+- **Trang chủ**: https://nexa.io.vn
+- **Tài liệu & Wiki**: https://wiki.nexa.io.vn
+- **Trung tâm hỗ trợ**: https://nexa.io.vn/support
+- **Mã nguồn & Ad Feed công khai**: https://github.com/Nexa-Limited/Nexa-Studio-Ayg-Public
+- **Cộng đồng**: [Facebook](https://facebook.com/nexa.software) · [Telegram](https://t.me/nexa_discussion)
+
 
