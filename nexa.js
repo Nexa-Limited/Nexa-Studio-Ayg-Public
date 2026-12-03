@@ -25,76 +25,6 @@ const NEXA_DATA = {
   },
   "products": [
     {
-      "id": "ndm",
-      "shortName": "NDM",
-      "name": "Nexa Download Manager",
-      "targetId": "nexa_ndm",
-      "url": "https://nexa.io.vn/download-manager",
-      "pricing": {
-        "vi": "Dùng thử 30 ngày • Pro từ 20.000đ/tháng",
-        "en": "30-Day Trial • Pro from 20k VND/mo"
-      },
-      "highlights": {
-        "vi": [
-          "Tăng tốc tải đa luồng 32 phân đoạn (10x)",
-          "Tự động bắt link video 4K/8K & HLS m3u8",
-          "Smart Resume & hỗ trợ P2P/BitTorrent"
-        ],
-        "en": [
-          "32-segment multi-thread acceleration (10x)",
-          "Smart 4K/8K DASH & HLS m3u8 stream capture",
-          "Smart Resume & P2P/BitTorrent support"
-        ]
-      },
-      "copy": {
-        "vi": {
-          "title": "Nexa Download Manager — Tăng tốc tải 32 phân đoạn & Bắt link 4K",
-          "body": "Phân mảnh tệp tin đa luồng thông minh tăng tốc tới 10x, tự động bắt video 4K/8K, khôi phục kết nối khi rớt mạng và hỗ trợ BitTorrent. Dùng thử 30 ngày • Gói Pro từ 20k/tháng.",
-          "cta": "Chi tiết NDM"
-        },
-        "en": {
-          "title": "Nexa Download Manager — 32-Segment Acceleration & 4K Capture",
-          "body": "Split downloads into 32 parallel segments for up to 10x speed, capture 4K/8K streams across 1,000+ sites, auto-resume dropped links, and download P2P/BitTorrent. 30-day trial • Pro from 20k/mo.",
-          "cta": "Explore NDM"
-        }
-      }
-    },
-    {
-      "id": "nox",
-      "shortName": "NOX",
-      "name": "Nexa Optimizer",
-      "targetId": "nexa_optimizer",
-      "url": "https://nexa.io.vn/optimizer",
-      "pricing": {
-        "vi": "Dùng thử 30 ngày • Pro từ 25.000đ/tháng",
-        "en": "30-Day Trial • Pro from 25k VND/mo"
-      },
-      "highlights": {
-        "vi": [
-          "Triệt tiêu độ trễ DPC/ISR Latency < 0.9ms",
-          "Auto RAM Standby Purger & khóa Timer 0.500ms",
-          "Tạo điểm khôi phục Safe VSS & 0% Bloatware"
-        ],
-        "en": [
-          "Reduce DPC/ISR Latency below 0.9ms",
-          "Auto Standby RAM Purger & 0.500ms Timer lock",
-          "Safe VSS Restore Point & 0% Bloatware"
-        ]
-      },
-      "copy": {
-        "vi": {
-          "title": "Nexa Optimizer — Triệt tiêu độ trễ Windows & DPC Latency < 0.9ms",
-          "body": "Tinh chỉnh chuyên sâu nhân Windows cho game thủ và lập trình viên: dọn RAM Standby tự động, khóa Timer Resolution 0.500ms, gỡ bloatware và tạo Safe VSS Restore Point.",
-          "cta": "Chi tiết Optimizer"
-        },
-        "en": {
-          "title": "Nexa Optimizer — Windows Kernel Tuning & DPC Latency < 0.9ms",
-          "body": "Deep Windows optimization for gamers and developers: automatic Standby RAM purging, 0.500ms Timer Resolution lock, bloatware removal, and Safe VSS Restore Points.",
-          "cta": "Explore Optimizer"
-        }
-      }
-    },
-    {
       "id": "nexadns",
       "shortName": "NexaDNS",
       "name": "NexaDNS",
@@ -126,41 +56,6 @@ const NEXA_DATA = {
           "title": "NexaDNS — Sub-5ms Anycast DNS Shield & 99.8% Ad/Malware Blocking",
           "body": "Encrypted DoH/DoT/DoQ DNS protection with Vietnam edge PoPs (< 5ms). Free forever tier (300k queries/mo) or unlimited Pro from 25k/mo with 1-tap device profiles.",
           "cta": "Explore NexaDNS"
-        }
-      }
-    },
-    {
-      "id": "combo",
-      "shortName": "Combo -20%",
-      "name": "Combo Nexa & Student Pro",
-      "targetId": "nexa_pricing",
-      "url": "https://nexa.io.vn/pricing",
-      "pricing": {
-        "vi": "Combo 600.000đ/năm (-20%) • Sinh viên .edu.vn 0đ",
-        "en": "Combo 600k VND/yr (-20%) • .edu.vn Students Free"
-      },
-      "highlights": {
-        "vi": [
-          "Combo 1 năm: NDM Pro + NOX Pro + NexaDNS Pro",
-          "Tiết kiệm 150.000đ (600k thay vì 750k)",
-          "Sinh viên .edu.vn: Miễn phí 1 tháng trọn bộ Pro"
-        ],
-        "en": [
-          "1-Year Combo: NDM Pro + NOX Pro + NexaDNS Pro",
-          "Save 20% (600k instead of 750k VND/year)",
-          ".edu.vn Students: 1 month full Pro bundle free"
-        ]
-      },
-      "copy": {
-        "vi": {
-          "title": "Combo Nexa Pro tiết kiệm 20% & Miễn phí 1 tháng cho Sinh viên",
-          "body": "Sở hữu trọn bộ NDM Pro, NOX Pro và NexaDNS Pro chỉ 600.000đ/năm (tiết kiệm 150.000đ) hoặc đăng ký miễn phí 100% tháng đầu với email sinh viên .edu.vn tại nexa.io.vn.",
-          "cta": "Xem bảng giá"
-        },
-        "en": {
-          "title": "Nexa Pro Combo (20% Off) & Free 1-Month Student Bundle (.edu.vn)",
-          "body": "Get NDM Pro, NOX Pro, and NexaDNS Pro together for 600k VND/year (save 20%), or claim 1 month free with a .edu.vn university email at nexa.io.vn.",
-          "cta": "View Pricing"
         }
       }
     }
